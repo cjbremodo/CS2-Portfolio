@@ -27,3 +27,5 @@
 > [programmingexercises.md](https://github.com/cjbremodo/CS2-Portfolio/blob/main/q2%20/programmingexercises.md)
 
 > [programmingexercises2.md](https://github.com/cjbremodo/CS2-Portfolio/blob/main/q2%20/programmingexercises2.md)
+
+> {programmingexercises3.md](https://github.com/cjbremodo/CS2-Portfolio/blob/main/q2%20/programmingexercises3.md)
